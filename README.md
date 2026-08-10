@@ -1,3 +1,11 @@
+# ⚠️ ARCHIVED — SUPERSEDED ⚠️
+
+**This project has been superseded by [grey-box/symmetry-project](https://github.com/grey-box/symmetry-project), the canonical monorepo for Project Symmetry (2025–present).**
+
+This repository was an experimental Q&A dataset generator for Wikipedia article translation pairs. Its functionality has been upstreamed into `symmetry-project`'s unified backend. No further development here.
+
+---
+
 # Wikipedia Q&A Dataset Generator
 
 A tool for generating translation Q&A datasets from Wikipedia articles using semantic sentence alignment.
